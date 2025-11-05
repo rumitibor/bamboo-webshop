@@ -1,0 +1,181 @@
+<main class="mb-4">
+  <div class="container px-4 px-lg-5">
+    <div class="row gx-4 gx-lg-5 justify-content-center">
+      <div class="col-md-10 col-lg-8 col-xl-7">
+        <h3 class="my-5">Registration form</h3>
+        <div class="my-5">
+          <form
+            [formGroup]="customerRegForm"
+            (ngSubmit)="submitRegForm()"
+            novalidate
+          >
+            <div *ngIf="firstName" class="form-floating my-2">
+              <input
+                class="form-control"
+                id="firstName"
+                type="text"
+                formControlName="firstName"
+                placeholder="Enter your first name..."
+              />
+              <label for="firstName">First Name</label>
+              <div
+                *ngIf="firstName.invalid && firstName.touched"
+                class="small text-danger"
+              >
+                A name is required.
+              </div>
+            </div>
+            <div *ngIf="lastName" class="form-floating my-2">
+              <input
+                class="form-control"
+                id="lastName"
+                type="text"
+                formControlName="lastName"
+                placeholder="Enter your last name..."
+              />
+              <label for="lastName">Last Name</label>
+              <div
+                *ngIf="lastName.invalid && lastName.touched"
+                class="small text-danger"
+              >
+                A name is required.
+              </div>
+            </div>
+
+            <div *ngIf="email" class="form-floating my-2">
+              <input
+                class="form-control"
+                id="email"
+                type="email"
+                formControlName="email"
+                placeholder="Enter your email..."
+              />
+              <label for="email">Email</label>
+              <div
+                *ngIf="email.invalid && email.touched"
+                class="small text-danger"
+              >
+                A valid email is required.
+              </div>
+            </div>
+
+            <div *ngIf="address" class="form-floating my-2">
+              <input
+                class="form-control"
+                id="address"
+                type="text"
+                formControlName="address"
+                placeholder="Enter your address..."
+              />
+              <label for="address">Address</label>
+              <div
+                *ngIf="address.invalid && address.touched"
+                class="small text-danger"
+              >
+                An address is required.
+              </div>
+            </div>
+            <div *ngIf="city" class="form-floating my-2">
+              <input
+                class="form-control"
+                id="city"
+                type="text"
+                formControlName="city"
+                placeholder="Enter your city..."
+              />
+              <label for="city">City</label>
+              <div
+                *ngIf="city.invalid && city.touched"
+                class="small text-danger"
+              >
+                An address is required.
+              </div>
+            </div>
+            <div *ngIf="state" class="form-floating my-2">
+              <input
+                class="form-control"
+                id="state"
+                type="text"
+                formControlName="state"
+                placeholder="Enter your state..."
+              />
+              <label for="state">State</label>
+              <div
+                *ngIf="state.invalid && state.touched"
+                class="small text-danger"
+              >
+                A state is required.
+              </div>
+            </div>
+            <div *ngIf="country" class="form-floating my-2">
+              <input
+                class="form-control"
+                id="country"
+                type="text"
+                formControlName="country"
+                placeholder="Enter your country..."
+              />
+              <label for="country">Country</label>
+              <div
+                *ngIf="country.invalid && country.touched"
+                class="small text-danger"
+              >
+                A country is required.
+              </div>
+            </div>
+            <div class="row g-2 my-2">
+              <!-- Country Code Dropdown -->
+              <div class="col-md-3">
+                <div class="form-floating">
+                  <select
+                    class="form-select"
+                    id="countryCode"
+                    formControlName="countryCode"
+                    (change)="onCountryCodeChange()"
+                  >
+                    <option value="+36">🇭🇺 +36</option>
+                    <option value="+49">🇩🇪 +49</option>
+                    <option value="+1">🇺🇸 +1</option>
+                    <option value="+44">🇬🇧 +44</option>
+                    <option value="+420">🇨🇿 +420</option>
+                  </select>
+                  <label for="countryCode">Előhívó</label>
+                </div>
+              </div>
+
+              <!-- Phone input -->
+              <div class="col-md-9">
+                <div class="form-floating">
+                  <input
+                    class="form-control"
+                    id="phone"
+                    type="text"
+                    formControlName="phone"
+                    placeholder="Telefonszám"
+                  />
+                  <label for="phone">Telefonszám</label>
+                  <div
+                    *ngIf="phone?.invalid && phone?.touched"
+                    class="small text-danger"
+                  >
+                    Adj meg egy érvényes telefonszámot!
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Submit Button-->
+            <button
+              class="btn btn-primary text-uppercase mt-2"
+              id="submitButton"
+              type="submit"
+              [disabled]="!customerRegForm.valid"
+            >
+              {{ updateCustomerId ? "Update" : "Registration" }}
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>

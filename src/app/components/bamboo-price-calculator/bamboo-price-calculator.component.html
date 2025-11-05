@@ -1,0 +1,71 @@
+<div class="calculator-row" [formGroup]="form">
+  <label class="calc-name">Árkalkulátor</label>
+  <!-- Terméktípus -->
+  <label class="inline">
+    Típus:
+    <select formControlName="type" (change)="recalculate()" class="input-calc">
+      <option value="potted">Földlabdás</option>
+      <option value="pole">Bambuszrúd</option>
+    </select>
+  </label>
+
+  <!-- Földlabdás (egy sorban) -->
+  <ng-container *ngIf="isPotted()">
+    <label class="inline">
+      Fajta:
+      <select formControlName="pottedId" class="input-calc">
+        <option *ngFor="let p of pottedList" [value]="p.id">
+          {{ p.name }} — {{ p.pricePerPiece | number : "1.0-0" }} Ft/db
+        </option>
+      </select>
+    </label>
+
+    <label class="inline">
+      Darab:
+      <input
+        type="number"
+        formControlName="pottedQty"
+        min="1"
+        class="input-calc"
+      />
+    </label>
+  </ng-container>
+
+  <!-- Bambuszrúd (egy sorban) -->
+  <ng-container *ngIf="isPole()">
+    <label class="inline">
+      Átmérő:
+      <select formControlName="diameter" class="input-calc">
+        <option value="20-30">20–30 mm — 300 Ft/m</option>
+        <option value="30-40">30–40 mm — 400 Ft/m</option>
+        <option value="40-50">40–50 mm — 600 Ft/m</option>
+      </select>
+    </label>
+
+    <label class="inline">
+      Hossz (m):
+      <input
+        type="number"
+        formControlName="length"
+        step="0.1"
+        min="0.1"
+        class="input-calc"
+      />
+    </label>
+
+    <label class="inline">
+      Darab:
+      <input
+        type="number"
+        formControlName="poleQty"
+        min="1"
+        class="input-calc"
+      />
+    </label>
+  </ng-container>
+
+  <!-- Végösszeg jobbra -->
+  <span class="price"
+    >Végösszeg: <strong>{{ totalPrice | number : "1.0-0" }} Ft</strong></span
+  >
+</div>

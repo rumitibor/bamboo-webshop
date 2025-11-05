@@ -1,0 +1,741 @@
+<!-- <div class="hero-container d-flex">
+  <section
+    class="hero-section d-flex align-items-center justify-content-center text-center"
+  >
+    <div class="hero-bg">
+
+      <video autoplay muted loop playsinline class="hero-image">
+        <source src="/img/bgvid.mp4" type="video/mp4" />
+        A böngésződ nem támogatja a videó lejátszást.
+      </video>
+      <div class="overlay-layer"></div>
+    </div>
+
+    <div class="hero-content container">
+      <h1 class="display-3 fw-bold animate-fade-in">
+        Üdvözöl a <span class="text-hero">Bambusz Liget</span>
+      </h1>
+      <p class="lead mt-3 animate-slide-up">
+        Fedezd fel a fenntartható bambusz világát. Élő növények, dekorációk és
+        inspiráló ötletek egy helyen.
+      </p>
+      <a
+        href="#termekek"
+        class="btn btn-outline-success rounded-pill px-4 py-2 mt-4 animate-fade-in delay-1s"
+      >
+        Fedezd fel a kínálatot
+      </a>
+    </div>
+  </section>
+</div> -->
+<!-- <section class="hero-modern">
+  <div class="hero-video-container">
+    <video autoplay muted loop playsinline class="hero-video" id="heroVideo">
+      <source src="/img/bgvid1.mp4" type="video/mp4" />
+      A böngésződ nem támogatja a videó lejátszást.
+    </video>
+    <div class="hero-video-overlay"></div>
+  </div>
+
+  <div class="hero-content-box">
+    <h1>Üdvözöl a <span>Bambusz Liget</span></h1>
+    <p>
+      Fedezd fel a fenntartható bambusz világát – növények, dekorációk,
+      inspiráció egy helyen.
+    </p>
+  </div>
+</section> -->
+
+<section class="hero-modern">
+  <div class="hero-video-container">
+    <video
+      #bgVideo
+      autoplay
+      muted
+      loop
+      playsinline
+      [src]="currentVideo"
+      class="hero-video"
+    >
+      A böngésződ nem támogatja a videó lejátszást.
+    </video>
+
+    <div class="hero-video-overlay"></div>
+  </div>
+
+  <div class="hero-content-box">
+    <h1>Üdvözöl a <span>Bambusz Liget</span></h1>
+    <p>
+      Fedezd fel a fenntartható bambusz világát – növények, dekorációk,
+      inspiráció egy helyen.
+    </p>
+  </div>
+</section>
+
+<app-bamboo-price-calculator></app-bamboo-price-calculator>
+
+<!-- Benefits Section -->
+<!-- Benefits Section -->
+<section class="benefits">
+  <div class="container text-center">
+    <h2 class="benefits-title">Miért válassz bambuszt?</h2>
+    <div class="benefits-grid">
+      <div class="benefit-card">
+        <div class="icon">🌱</div>
+        <h4>Környezetbarát</h4>
+        <p>Gyorsan nő, kevés vizet igényel, több CO₂-t köt meg, mint a fák.</p>
+      </div>
+      <div class="benefit-card">
+        <div class="icon">🎋</div>
+        <h4>Sokoldalú</h4>
+        <p>
+          Alkalmas kerítéshez, bútorhoz, kerti díszítéshez vagy akár főzéshez
+          is!
+        </p>
+      </div>
+      <div class="benefit-card">
+        <div class="icon">🏡</div>
+        <h4>Elegáns</h4>
+        <p>Békét és nyugalmat sugároz otthonodban vagy kertedben.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="product-bg">
+  <section class="product-section">
+    <div class="container">
+      <h2 class="section-title">Termékeink</h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="bambusz1.jpg" alt="Földlabdás bambusz" />
+          <h3>Földlabdás Bambusz</h3>
+          <p>Erőteljes gyökérzettel, ideális kerti telepítéshez.</p>
+          <span class="price">6 990 Ft</span>
+          <button>Kosárba</button>
+        </div>
+        <div class="product-card">
+          <img src="bambusz2.jpg" alt="Cserepes bambusz" />
+          <h3>Cserepes Bambusz</h3>
+          <p>Balkonra, teraszra is tökéletes választás.</p>
+          <span class="price">5 490 Ft</span>
+          <button>Kosárba</button>
+        </div>
+        <div class="product-card">
+          <img src="bambusz3.jpg" alt="Sárga szárú bambusz" />
+          <h3>Sárga Szárú</h3>
+          <p>Látványos megjelenés, gyors növekedés.</p>
+          <span class="price">7 990 Ft</span>
+          <button>Kosárba</button>
+        </div>
+        <div class="product-card">
+          <img src="bambusz4.jpg" alt="Törpe bambusz" />
+          <h3>Törpe Bambusz</h3>
+          <p>Kompakt növekedés, szép formájú levelek.</p>
+          <span class="price">4 990 Ft</span>
+          <button>Kosárba</button>
+        </div>
+      </div>
+      <div class="product-contact">
+        <p>
+          Válogass <strong>földlabdás bambuszaink közül</strong>, amely azonnal
+          új életet és friss zöld hangulatot visz kertedbe, vagy válassz
+          <strong>bambuszrudat méterre</strong>, amelyek természetes és időtálló
+          megoldást kínálnak kerítésekhez, bútorokhoz és kreatív dekorációkhoz.
+        </p>
+        <p>Megrendeléseket telefonon, a</p>
+        <p>.....</p>
+        <p>számon,</p>
+        <p>vagy e-mailben, a</p>
+        <p>.......</p>
+        <p>e-mail címen veszünk fel.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- Bamboo History Section -->
+<section
+  class="history d-flex flex-column align-items-center"
+  style="
+    background-image: url('./img/bg2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-size: 0.8rem;
+    line-height: 1.8;
+  "
+>
+  <h2 class="text-center" style="color: #c6b6af">A bambusz története</h2>
+  <div
+    class="shadow rounded-4"
+    style="
+      max-height: 600px;
+      overflow-y: auto;
+      border-left: 6px solid #6aaa64;
+      background-color: rgba(0, 0, 0, 0.7);
+      width: 90%;
+      margin: 0 auto;
+      padding: 40px;
+    "
+  >
+    <p class="lead" style="white-space: pre-line">
+      A bambusz a világ egyik leggyorsabban növő növénye. Híres szilárdságáról
+      és környezetbarát tulajdonságairól, évszázadok óta használják
+      építészetben, textiliparban, sőt még gasztronómiában is. Nálunk, a
+      <strong>Bambusz Ligetben</strong> helyben termesztett, egészséges
+      bambuszokat kínálunk, gondos odafigyeléssel.
+    </p>
+
+    <p class="lead">
+      A bambusz több mint <strong>30 millió éve</strong> jelen van bolygónkon,
+      és a Föld legősibb és legsokoldalúbb növényei közé tartozik. Szinte minden
+      kontinensen megtalálható, de különösen jelentős szerepet tölt be
+      <strong>Ázsia kultúráiban</strong> és gazdaságaiban.
+    </p>
+    <p class="lead">
+      Az erős civilizációkban a bambusz a <em>négy nemes növény</em> egyike (a
+      szilva, az orchidea és a krizantém mellett), és a
+      <strong>hosszú élet, kitartás és rugalmasság</strong> szimbóluma. A japán
+      építészetben és kertművészetben is alapvető elem: egyszerre testesíti meg
+      az egyszerűséget, természetközeliséget és harmóniát.
+    </p>
+    <p class="lead">
+      A történelem során a bambuszt
+      <strong
+        >fegyverként, papírként, bútoralapanyagként, hangszerként és
+        ételként</strong
+      >
+      is használták. A bambuszrügyek ma is népszerű hozzávalók az ázsiai
+      konyhákban.
+    </p>
+    <p class="lead">
+      A modern korban a bambusz új értelmet nyert: egyre többen ismerik fel
+      <strong>környezeti értékét</strong>. Nemcsak, hogy gyorsabban nő, mint
+      bármely más fa – napi akár <strong>1 métert</strong> is –, de nem igényel
+      vegyszereket vagy műtrágyát, miközben akár
+      <strong>35%-kal több szén-dioxidot</strong> képes megkötni, mint az
+      átlagos fák.
+    </p>
+    <p class="lead">
+      Ma a bambuszt újra felfedezik mint
+      <strong>fenntartható építőanyag</strong>, textilszál, sőt
+      <em>biológiailag lebomló műanyag-alternatíva</em>. A bambusz jelentése
+      újraértelmeződik: <strong>a jövő zöld reménysége</strong>.
+    </p>
+    <p class="lead">
+      Nálunk, a <strong>Bambusz Ligetben</strong>, elkötelezettek vagyunk
+      amellett, hogy ezt a csodálatos növényt
+      <strong>hazai környezetben is elérhetővé tegyük</strong> – kerted,
+      teraszod vagy otthonod számára. Büszkék vagyunk rá, hogy saját
+      termesztésű, egészséges bambuszainkkal nemcsak szépséget, hanem
+      <em>egy kis darab természetet</em> is elhozhatunk hozzád.
+    </p>
+  </div>
+</section>
+
+<!-- About Us -->
+
+<section class="about bg-success alt-bg">
+  <div class="container text-center">
+    <h2 class="about-title">🌿 Rólunk – A Bambusz Liget története</h2>
+    <p class="intro-text">
+      A <strong>Bambusz Liget</strong> egy apró kertből indult, ahol egyetlen
+      bambuszt ültettünk kísérletként. Nem telt el sok idő, és ez a kis növény
+      szerelemmé, majd hivatássá nőtte ki magát. Ma már több száz bambuszfajtát
+      ismerünk, nevelünk és gondozunk, hogy mások kertjébe is varázslatos, zöld
+      ligetek költözhessenek.
+    </p>
+
+    <div class="row justify-content-center feature-grid">
+      <div class="feature">
+        <h5>Kiváló minőség</h5>
+        <p>
+          Minden egyes bambuszt saját kertészetünkben nevelünk, odafigyelve az
+          egészséges gyökérzetre, erős hajtásokra és a fajtára jellemző formára.
+          Csak olyan növény kerül hozzád, amit mi is szívesen látnánk a saját
+          kertünkben.
+        </p>
+      </div>
+      <div class="feature">
+        <h5>Személyes tanácsadás</h5>
+        <p>
+          Nemcsak eladunk – végigkísérünk a bambuszod teljes élettörténetén.
+          Segítünk a fajtaválasztásban, ültetési tippeket adunk, és bármikor
+          fordulhatsz hozzánk, ha kérdésed vagy problémád akad.
+        </p>
+      </div>
+      <div class="feature">
+        <h5>Gyors és biztonságos szállítás</h5>
+        <p>
+          Országszerte szállítunk, gondosan becsomagolva, hogy a bambuszod
+          frissen, épen és ültetésre készen érkezzen. Tudjuk, hogy alig várod az
+          új lakót a kertedbe, ezért nálunk a gyorsaság alap.
+        </p>
+      </div>
+    </div>
+
+    <p class="closing-text mt-4">
+      A <strong>Bambusz Liget</strong>-nél nemcsak növényt vásárolsz – velünk
+      együtt egy zöldebb, nyugodtabb, természetközelibb életet is választasz.
+      Ültess velünk, és teremts saját bambuszoázist!
+    </p>
+  </div>
+</section>
+
+<!-- Image Carousel -->
+
+<!-- Featured Products -->
+<section
+  class="d-flex flex-column align-items-center"
+  style="
+    background-image: url('./img/bg1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+  "
+>
+  <section
+    class="container-fluid py-5"
+    style="background-color: rgba(231, 227, 227, 0.3)"
+  >
+    <h2
+      class="text-center mb-5 mt-3"
+      style="
+        color: #c6b6af;
+        background-color: rgba(0, 0, 0, 0.7);
+        padding: 30px;
+        border-radius: 8px;
+        font-weight: 400;
+        font-size: 40px;
+        letter-spacing: 5px;
+      "
+    >
+      Bambuszfajtáink
+    </h2>
+    <div class="row g-4">
+      <div class="card-bamboo col-md-12">
+        <div class="card-sort h-100 d-flex flex-row">
+          <div class="w-50 m-2">
+            <img
+              src="img/car4.jpg"
+              class="img-fluid h-100 object-fit-cover rounded-end"
+              alt="Phyllostachys aureosulcata 'Alata'"
+            />
+          </div>
+          <div class="card-body w-50 m-2">
+            <h5 class="card-title">Phyllostachys aureosulcata 'Alata'</h5>
+            <p class="card-text">
+              A <strong>Phyllostachys aureosulcata 'Alata'</strong> a
+              sárgacsíkos bambusz zöld szárú változata, amely gyors
+              növekedésével és kiváló hidegtűrésével hódít. Ideális választás
+              sövényként, belátásgátlónak vagy dísznövényként.
+            </p>
+            <ul class="ps-3">
+              <li>
+                <strong>Megjelenés:</strong> Mélyzöld, fényes szárak, enyhén
+                kígyózó formával, fiatalon lilás árnyalattal.
+              </li>
+              <li>
+                <strong>Méret:</strong> 6–8 méter, gyors növekedésű, erőteljes
+                fajta.
+              </li>
+              <li>
+                <strong>Szár:</strong> Vastagság: 3–5 cm, erőteljes és rugalmas,
+                ritkán sárga csíkos.
+              </li>
+              <li>
+                <strong>Lombozat:</strong> Dús, sötétzöld levelek, egész évben
+                dekoratív megjelenés.
+              </li>
+              <li>
+                <strong>Fényigény:</strong> Napos vagy félárnyékos fekvést
+                kedvel, fény hatására színeződhet.
+              </li>
+              <li>
+                <strong>Talajigény:</strong> Laza szerkezetű, jó vízáteresztő,
+                tápanyagban gazdag talajban fejlődik a legjobban.
+              </li>
+              <li>
+                <strong>Vízigény:</strong> Közepes, de a nedvesebb környezetet
+                kedveli. Szárazságtűrése közepes.
+              </li>
+              <li>
+                <strong>Terjedés:</strong> Futó rizómás fajta,
+                <em>terjedésgátló használata erősen javasolt!</em>
+              </li>
+              <li>
+                <strong>Télállóság:</strong> -20 °C-ig fagytűrő, egész évben
+                kint tartható.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="card-bamboo col-md-12">
+        <div class="card-sort h-100 d-flex flex-row">
+          <div class="card-body w-50 m-2">
+            <h5 class="card-title">Phyllostachys aureosulcata</h5>
+            <p class="card-text">
+              A <strong>Phyllostachys aureosulcata</strong>, más néven
+              <em>sárgacsíkos bambusz</em>, egy impozáns megjelenésű, közepes
+              méretű bambuszfajta, melyet szárának sárga csíkos mintázata tesz
+              különlegessé. Jellemzően
+              <strong>napos vagy félárnyékos helyen</strong> érzi jól magát, és
+              <strong>átlagos vízigényű</strong>.
+            </p>
+
+            <ul class="text-muted ps-3">
+              <li>
+                <strong>Megjelenés:</strong> Jellegzetessége a szárán végigfutó
+                sárga csík, mely a zöld alapszínnel erős kontrasztot alkot.
+              </li>
+              <li>
+                <strong>Méret:</strong> Magassága elérheti a 4–6 métert, a szár
+                átmérője akár 4–5 cm is lehet.
+              </li>
+              <li>
+                <strong>Szár:</strong> Színe a napsütés és környezeti tényezők
+                hatására változhat.
+              </li>
+              <li>
+                <strong>Lombozat:</strong> Sűrű, idővel eltakarja az alsóbb
+                szárakat is, hacsak nem ritkítjuk.
+              </li>
+              <li>
+                <strong>Fényigény:</strong> Napos vagy félárnyékos helyen
+                fejlődik jól.
+              </li>
+              <li>
+                <strong>Talajigény:</strong> Tápanyagban gazdag, jó vízáteresztő
+                képességű talajt igényel.
+              </li>
+              <li>
+                <strong>Vízigény:</strong> Átlagos, de a nedves talajt
+                kifejezetten kedveli.
+              </li>
+              <li>
+                <strong>Terjedés:</strong> Rizómái lassan, de hatékonyan
+                terjeszkednek – érdemes terjedésgátlót használni.
+              </li>
+            </ul>
+          </div>
+
+          <div class="w-50 m-2">
+            <img
+              src="img/car3.jpg"
+              class="img-fluid h-100 object-fit-cover"
+              alt="Futó bambusz"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div class="card-bamboo col-md-12">
+        <div class="card-sort h-100 d-flex flex-row">
+          <div class="w-50 m-2">
+            <img
+              src="img/car2.jpg"
+              class="img-fluid h-100 object-fit-cover rounded-end"
+              alt="Phyllostachys viridiglaucescens"
+            />
+          </div>
+          <div class="card-body w-50 m-2">
+            <h5 class="card-title">Phyllostachys viridiglaucescens</h5>
+            <p class="card-text">
+              A <strong>Phyllostachys viridiglaucescens</strong> egy elegáns,
+              gyors növekedésű, futó rizómás bambuszfajta, mely kiválóan
+              alkalmas sövényként, térelválasztóként vagy exkluzív kerti
+              látványelemként. Sűrű lombozata és magasra törő szárai miatt
+              kedvelt választás.
+            </p>
+            <ul class="ps-3">
+              <li>
+                <strong>Megjelenés:</strong> Egyenes, élénkzöld szárak, gyakran
+                enyhén kékes árnyalattal, fényes felülettel.
+              </li>
+              <li>
+                <strong>Magasság:</strong> 8–10 méter is lehet ideális
+                körülmények között.
+              </li>
+              <li>
+                <strong>Szár:</strong> Erőteljes, átmérője elérheti a 5–6 cm-t,
+                nóduszoknál enyhén megvastagodhat.
+              </li>
+              <li>
+                <strong>Lombozat:</strong> Nagy mennyiségű, sűrű levélzet, amely
+                hatékonyan takar és zajcsökkentő hatású lehet.
+              </li>
+              <li>
+                <strong>Fényigény:</strong> Napos vagy félárnyékos helyen
+                fejlődik a legjobban.
+              </li>
+              <li>
+                <strong>Talajigény:</strong> Tápanyagban gazdag, jó vízáteresztő
+                képességű talajban érzi jól magát.
+              </li>
+              <li>
+                <strong>Vízigény:</strong> Közepes vagy magas, a rendszeres
+                öntözést meghálálja, különösen a forró nyári időszakban.
+              </li>
+              <li>
+                <strong>Terjedés:</strong> Erősen futó rizómás fajta –
+                <em>terjedésgátló használata erősen ajánlott!</em>
+              </li>
+              <li>
+                <strong>Télállóság:</strong> -18 °C-ig fagytűrő, védett
+                fekvésben hosszú távon is megbízható.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="card-bamboo col-md-12">
+        <div class="card-sort h-100 d-flex flex-row">
+          <div class="card-body w-50 m-2">
+            <h5 class="card-title">Phyllostachys bissetii</h5>
+            <p class="card-text">
+              A <strong>Phyllostachys bissetii</strong> az egyik legellenállóbb
+              és legsűrűbb lombú futó bambuszfajta, kiváló választás sövénynek,
+              zajvédő falnak vagy térelválasztónak. Gyors növekedése és kompakt
+              megjelenése miatt közkedvelt a kertépítők körében.
+            </p>
+            <ul class="ps-3">
+              <li>
+                <strong>Megjelenés:</strong> Egyenes, sima, sötétzöld szárak
+                sűrű, mélyzöld lombbal.
+              </li>
+              <li>
+                <strong>Magasság:</strong> Átlagosan 5–7 méteresre nő, ideális
+                körülmények között akár 8 métert is elérhet.
+              </li>
+              <li>
+                <strong>Szár:</strong> Vékonyabb szárak jellemzik (3–4 cm
+                átmérő), de szilárdak és ellenállóak a széllel és hóval szemben.
+              </li>
+              <li>
+                <strong>Lombozat:</strong> Nagyon sűrű, télen is megmarad,
+                kiválóan takar egész évben.
+              </li>
+              <li>
+                <strong>Fényigény:</strong> Napos vagy félárnyékos fekvést
+                kedvel.
+              </li>
+              <li>
+                <strong>Talajigény:</strong> Jó vízáteresztő, tápanyagban gazdag
+                talajt szeret.
+              </li>
+              <li>
+                <strong>Vízigény:</strong> Mérsékelt; rendszeres öntözéssel
+                gyorsabban fejlődik, de szárazságtűrőbb, mint sok más bambusz.
+              </li>
+              <li>
+                <strong>Terjedés:</strong> Erőteljesen futó rizómás fajta –
+                <em>terjedésgátló telepítése javasolt.</em>
+              </li>
+              <li>
+                <strong>Télállóság:</strong> Kiváló – akár -24 °C-ig is
+                fagytűrő, így a leginkább hidegtűrő bambuszfajták egyike.
+              </li>
+            </ul>
+          </div>
+          <div class="w-50 m-2">
+            <img
+              src="img/car1.jpg"
+              class="img-fluid h-100 object-fit-cover rounded-end"
+              alt="Phyllostachys bissetii"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</section>
+
+<section
+  class="d-flex flex-column align-items-center"
+  style="
+    background-image: url('./img/bg1.jpg');
+    background-size: cover;
+    background-position: center;
+    /* background-attachment: fixed; */
+  "
+>
+  <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+    <h2 class="car-h2 text-center mb-4">Inspirációk a bambusz világából</h2>
+    <div class="carousel-inner">
+      <div
+        class="carousel-item"
+        *ngFor="let group of groupedImages; let i = index"
+        [class.active]="i === 0"
+      >
+        <div class="d-flex justify-content-center">
+          <div *ngFor="let img of group" class="px-2" style="flex: 1">
+            <img [src]="img" class="d-block w-100" alt="Bambusz kép" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <button
+      class="carousel-control-prev"
+      type="button"
+      data-bs-target="#carouselExample"
+      data-bs-slide="prev"
+    >
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button
+      class="carousel-control-next"
+      type="button"
+      data-bs-target="#carouselExample"
+      data-bs-slide="next"
+    >
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section class="container py-5">
+  <h2 class="text-center mb-4">Lépj kapcsolatba velünk</h2>
+  <div class="text-center">
+    <p class="lead">Kérdésed van? Szívesen segítünk!</p>
+    <a class="btn btn-outline-success" href="/kapcsolat">Kapcsolatfelvétel</a>
+  </div>
+</section>
+
+<!-- <section class="container my-5">
+  <h2 class="mb-4 text-center">🌱 Hogyan ültess bambuszt?</h2>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card shadow h-100">
+        <div class="card-grow">
+          <h5 class="card-title">📍 Hely kiválasztása</h5>
+          <p class="card-text">
+            Válassz napos vagy félárnyékos helyet, jó vízelvezetésű talajjal.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow h-100">
+        <div class="card-grow">
+          <h5 class="card-title">🪓 Ültetés előkészítése</h5>
+          <p class="card-text">
+            Áss egy gödröt kétszer akkorát, mint a gyökérlabda, és lazítsd fel a
+            talajt.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow h-100">
+        <div class="card-grow">
+          <h5 class="card-title">💧 Öntözés & gondozás</h5>
+          <p class="card-text">
+            Ültetés után alaposan öntözd meg, majd rendszeresen nedvesen tartsd
+            a talajt.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section> -->
+
+<section class="container my-5">
+  <h2 class="mb-4 text-center">🌱 Hogyan ültess és gondozz bambuszt?</h2>
+  <div class="row g-4">
+    <!-- Hely kiválasztása -->
+    <div class="col-md-4">
+      <div class="card shadow h-100">
+        <div class="card-grow p-3">
+          <h5 class="card-title p-4">📍 Hely kiválasztása</h5>
+          <p class="card-text">
+            A bambusz legjobban napos vagy félárnyékos helyen fejlődik. Olyan
+            területet válassz, ahol a növény kap legalább napi 4–6 óra közvetlen
+            fényt, és a talaj jó vízelvezetésű.
+          </p>
+          <p class="card-text">
+            Kerüld a teljesen árnyékos részeket, mert ott a növekedés lassú lesz
+            és a szárak gyengébbek maradnak. Szélvédett hely előnyös, mivel a
+            fiatal hajtások érzékenyek az erős szélre.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ültetés előkészítése -->
+    <div class="col-md-4">
+      <div class="card shadow h-100">
+        <div class="card-grow p-3">
+          <h5 class="card-title p-4">🪓 Ültetés előkészítése</h5>
+          <p class="card-text">
+            Áss egy gödröt kétszer akkorára, mint a gyökérlabda átmérője, és
+            körülbelül 30–40 cm mélyre. Lazítsd fel a talajt, hogy a gyökerek
+            könnyen terjeszkedhessenek.
+          </p>
+          <p class="card-text">
+            Ha a talaj kötött, keverj bele komposztot és homokot a jobb
+            vízelvezetés érdekében. A gödör aljába tehetsz szerves trágyát vagy
+            érett komposztot, majd takard be egy vékony réteg földdel, hogy a
+            gyökerek ne érintkezzenek közvetlenül a trágyával.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Öntözés és gondozás -->
+    <div class="col-md-4">
+      <div class="card shadow h-100">
+        <div class="card-grow p-3">
+          <h5 class="card-title p-4">💧 Öntözés & gondozás</h5>
+          <p class="card-text">
+            Ültetés után bőségesen öntözd meg, hogy a föld teljesen átitatódjon.
+            Az első hónapban rendszeresen, heti 2–3 alkalommal öntözd, különösen
+            száraz időszakban.
+          </p>
+          <p class="card-text">
+            A bambusz gyors növekedésű, így tápanyagigénye magas. Tavasszal és
+            nyáron használj magas nitrogéntartalmú műtrágyát vagy szerves
+            komposztot. A talaj takarása (mulcsozás) segít a nedvesség
+            megtartásában és a gyomok visszaszorításában.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container my-5">
+  <h2 class="mb-4 text-center">📦 Szállítás és gondozás</h2>
+  <div class="row text-center g-4">
+    <div class="col-md-4">
+      <div class="p-4 bg-white rounded-4 shadow-sm h-100">
+        <h3 class="mb-2">🚚 Gyors szállítás</h3>
+        <p class="text-muted">
+          3-5 munkanapon belül kézbesítjük egész Magyarországon belül.
+        </p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="p-4 bg-white rounded-4 shadow-sm h-100">
+        <h3 class="mb-2">🪴 Élő növény csomagolás</h3>
+        <p class="text-muted">
+          Speciális csomagolásban érkezik, hogy a növény ne sérüljön meg
+          útközben.
+        </p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="p-4 bg-white rounded-4 shadow-sm h-100">
+        <h3 class="mb-2">📘 Gondozási útmutató</h3>
+        <p class="text-muted">
+          Minden csomaghoz részletes útmutatót adunk a sikeres neveléshez.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>

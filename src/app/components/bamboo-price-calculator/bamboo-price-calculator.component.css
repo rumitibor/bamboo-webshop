@@ -1,0 +1,83 @@
+.calculator-row {
+  display: flex;
+  height: 120px;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+
+  background: #92e049;
+
+  /* kitartunk az "egy sorban" elrendezés mellett; ha túl keskeny a konténer,
+     vízszintes görgetést engedünk */
+  white-space: nowrap;
+  overflow-x: auto;
+}
+
+.calc-name {
+  font-size: 30px;
+  font-weight: 800;
+
+  margin-right: 50px;
+}
+
+/* .inline {
+
+  background-color: #8e9e92;
+}
+
+.input-calc {
+  background-color: #8f9590;
+}
+
+select,
+input {
+  width: 90px;
+  padding: 6px;
+  box-sizing: border-box;
+} */
+
+.input-calc {
+  background-color: #dbd3c2; /* Világos háttér */
+  border: 1px solid #ccc; /* Halvány szürke keret */
+  border-radius: 6px; /* Lekerekített sarkok */
+  padding: 6px 10px; /* Belső margó */
+  font-size: 14px; /* Olvasható méret */
+  transition: all 0.2s ease-in-out; /* Finom animáció */
+  outline: none; /* Kék keret eltüntetése */
+}
+
+/* Fókusz állapot (kattintáskor vagy tabra) */
+.input-calc:focus {
+  border-color: #010101; /* Zöld keret */
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.4); /* Halvány zöld ragyogás */
+  background-color: #ffffff; /* Fehérebb háttér fókuszban */
+}
+
+/* Select nyíl szebb megjelenése */
+select.input-calc {
+  appearance: none; /* Böngésző alapértelmezett nyíl eltüntetése */
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%204%205'%3E%3Cpath%20fill='%23666'%20d='M2%200L0%202h4z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 8px center;
+  background-size: 8px 10px;
+  padding-right: 24px; /* Hely a nyílnak */
+}
+
+/* Egységes magasság input és select esetén */
+.input-calc {
+  height: 34px;
+  line-height: 1.4;
+}
+
+.subtotal {
+  margin-left: 6px;
+  font-size: 14px;
+}
+
+.price {
+  margin-left: auto; /* jobbra tolja */
+  font-weight: 700;
+  color: #1e7e34;
+  white-space: nowrap;
+  padding-right: 30px;
+}
